@@ -1,0 +1,246 @@
+{
+ "today": "2026-12-23",
+ "call": {
+  "client": "bloom",
+  "inMinutes": 10,
+  "topic": "Festive film sign-off and January plan"
+ },
+ "people": {
+  "RM": "Riya Menon",
+  "PS": "Pranav Shah",
+  "NV": "Neha Verma",
+  "AK": "Arjun Kale"
+ },
+ "clients": [
+  {
+   "id": "bloom",
+   "name": "Bloom Skincare",
+   "contact": "Meera Iyer",
+   "role": "Brand lead"
+  },
+  {
+   "id": "kestrel",
+   "name": "Kestrel Motors",
+   "contact": "Rohan Das",
+   "role": "Marketing head"
+  },
+  {
+   "id": "sunrise",
+   "name": "Sunrise Foods",
+   "contact": "Farah Khan",
+   "role": "Brand manager"
+  },
+  {
+   "id": "halo",
+   "name": "Halo Jewellers",
+   "contact": "Vikram Sethi",
+   "role": "Owner"
+  }
+ ],
+ "messages": [
+  {
+   "client": "bloom",
+   "who": "Meera Iyer",
+   "at": "2026-12-23T11:40",
+   "channel": "WhatsApp",
+   "text": "The second cut is much better. Can the logo stay on screen longer? We need the final by the 29th."
+  },
+  {
+   "client": "bloom",
+   "who": "Meera Iyer",
+   "at": "2026-12-21T16:05",
+   "channel": "Email",
+   "text": "Sharing the grade notes with our founder. Will confirm soon."
+  },
+  {
+   "client": "kestrel",
+   "who": "Rohan Das",
+   "at": "2026-12-22T18:20",
+   "channel": "Email",
+   "text": "Script is with legal. Expect comments after the holiday."
+  },
+  {
+   "client": "sunrise",
+   "who": "Farah Khan",
+   "at": "2026-12-19T10:00",
+   "channel": "Call",
+   "text": "Please send the storyboard options before Christmas."
+  },
+  {
+   "client": "halo",
+   "who": "Vikram Sethi",
+   "at": "2026-12-18T14:30",
+   "channel": "WhatsApp",
+   "text": "Happy with the thumbnails. Send the invoice."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "client": "bloom",
+   "name": "Festive hero film"
+  },
+  {
+   "id": "p2",
+   "client": "bloom",
+   "name": "January reels"
+  },
+  {
+   "id": "p3",
+   "client": "kestrel",
+   "name": "EV launch film"
+  },
+  {
+   "id": "p4",
+   "client": "sunrise",
+   "name": "Oats campaign"
+  },
+  {
+   "id": "p5",
+   "client": "halo",
+   "name": "Bridal thumbnails"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T1",
+   "client": "bloom",
+   "project": "p1",
+   "title": "Extend logo hold on cut 2",
+   "owner": "PS",
+   "due": "2026-12-23",
+   "waitingOn": "us"
+  },
+  {
+   "id": "T2",
+   "client": "bloom",
+   "project": "p1",
+   "title": "Approve colour grade",
+   "owner": "NV",
+   "due": "2026-12-22",
+   "waitingOn": "client"
+  },
+  {
+   "id": "T3",
+   "client": "bloom",
+   "project": "p2",
+   "title": "Send reel scripts",
+   "owner": "RM",
+   "due": "2026-12-28",
+   "waitingOn": "us"
+  },
+  {
+   "id": "T4",
+   "client": "kestrel",
+   "project": "p3",
+   "title": "Legal comments on script",
+   "owner": "RM",
+   "due": "2026-12-28",
+   "waitingOn": "client"
+  },
+  {
+   "id": "T5",
+   "client": "kestrel",
+   "project": "p3",
+   "title": "Location options",
+   "owner": "NV",
+   "due": "2026-12-24",
+   "waitingOn": "us"
+  },
+  {
+   "id": "T6",
+   "client": "sunrise",
+   "project": "p4",
+   "title": "Storyboard options",
+   "owner": "NV",
+   "due": "2026-12-22",
+   "waitingOn": "us"
+  },
+  {
+   "id": "T7",
+   "client": "sunrise",
+   "project": "p4",
+   "title": "Confirm shoot date",
+   "owner": "RM",
+   "due": "2026-12-23",
+   "waitingOn": "client"
+  },
+  {
+   "id": "T8",
+   "client": "halo",
+   "project": "p5",
+   "title": "Export final thumbnails",
+   "owner": "PS",
+   "due": "2026-12-30",
+   "waitingOn": "us"
+  }
+ ],
+ "invoices": [
+  {
+   "id": "INV-31",
+   "client": "bloom",
+   "title": "Festive film, 50% advance",
+   "amount": 240000,
+   "due": "2026-12-15",
+   "waitingOn": "client"
+  },
+  {
+   "id": "INV-34",
+   "client": "kestrel",
+   "title": "Launch film pre-production",
+   "amount": 180000,
+   "due": "2027-01-05",
+   "waitingOn": "client"
+  },
+  {
+   "id": "INV-35",
+   "client": "halo",
+   "title": "Thumbnail pack",
+   "amount": 45000,
+   "due": "2026-12-23",
+   "waitingOn": "us"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "H1",
+   "name": "Isha Rao",
+   "role": "Motion designer",
+   "client": "bloom",
+   "project": "p2",
+   "next": "Send offer",
+   "due": "2026-12-23",
+   "waitingOn": "us"
+  },
+  {
+   "id": "H2",
+   "name": "Dev Malhotra",
+   "role": "Editor",
+   "client": "kestrel",
+   "project": "p3",
+   "next": "Candidate to return edit test",
+   "due": "2026-12-26",
+   "waitingOn": "candidate"
+  }
+ ],
+ "deals": [
+  {
+   "id": "S1",
+   "client": "bloom",
+   "title": "Summer sunscreen campaign",
+   "amount": 900000,
+   "next": "Send estimate",
+   "due": "2026-12-24",
+   "waitingOn": "us"
+  },
+  {
+   "id": "S2",
+   "client": "sunrise",
+   "title": "Annual social retainer",
+   "amount": 1500000,
+   "next": "Client to review proposal",
+   "due": "2026-12-21",
+   "waitingOn": "client"
+  }
+ ]
+}
