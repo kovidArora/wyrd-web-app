@@ -4,7 +4,7 @@ import { client } from "./client.js";
 import { list } from "./lists.js";
 
 export const AREAS = { projects: "Projects", clients: "Clients", finance: "Finance", hiring: "Hiring", sales: "Sales" };
-// Each role sees only its areas. `me` limits Home and Projects to that person's own tasks.
+// Each role sees only its areas. `me` limits Home and the area pages to that person's own tasks.
 const ROLES = {
   producer: { label: "Producer (all five)", areas: Object.keys(AREAS) },
   editor: { label: "Editor (Projects, Clients)", areas: ["projects", "clients"], me: "PS" },

@@ -8,7 +8,8 @@ export function client(ctx, id) {
   const c = db.clients.find((x) => x.id === id);
   if (!c) return ui.empty("Client not found.");
   const last = lastMessage(db, id);
-  const mine = items(ctx).filter((x) => x.client === id);
+  // On a call you need the whole picture, so this ignores the "only my tasks" limit.
+  const mine = items({ ...ctx, role: { ...ctx.role, me: null } }).filter((x) => x.client === id);
   const rows = (list, none) => list.map((x) => itemRow(db, x, { showClient: false })).join("") || ui.empty(none);
   const late = mine.filter((x) => x.due < db.today).length;
 
