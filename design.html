@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system</title>
+  <link rel="stylesheet" href="system.css"><script src="js/theme.js"></script>
+</head>
+<body>
+  <main class="stack" id="out" style="max-width:900px;margin:auto;padding:var(--s4) var(--s3)"></main>
+  <script type="module">
+    import * as ui from "./js/ui.js";
+    const colours = ["bg","surface","line","text","soft","accent","us","them","bad","good"];
+    const swatches = colours.map((c) => `<div><div class="card" style="background:var(--${c});height:56px"></div><p class="small">--${c}</p></div>`).join("");
+    const type = [["title","Title 28"],["heading","Heading 17"],["body","Body 15"],["small","Small 13"]]
+      .map(([k, l]) => `<p style="font:var(--t-${k})">${l}: Waiting on the client</p>`).join("");
+    const space = [["s1",4],["s2",8],["s3",16],["s4",24],["s5",40]]
+      .map(([k, px]) => `<div class="line"><div style="width:var(--${k});height:16px;background:var(--accent)"></div><span class="small">--${k} · ${px}px</span></div>`).join("");
+    document.getElementById("out").innerHTML = `
+      <div class="line between"><h1>Design system</h1><span class="line"><a href="index.html">Back to app</a><button class="btn" id="theme-toggle">Light / dark</button></span></div>
+      ${ui.card("Colours", `<div class="line">${swatches}</div><p class="small">Orange with a solid edge means waiting on us. Purple with a dashed edge means waiting on the client. Red means late.</p>`)}
+      ${ui.card("Type scale", type)}
+      ${ui.card("Spacing", space)}
+      ${ui.card("1. Button", `<div class="line">${ui.button("Primary","primary")}${ui.button("Default")}</div>`)}
+      ${ui.card("2. Input", ui.select("demo","Viewing as",[["a","Producer"],["b","Editor"]],"a"))}
+      ${ui.card("3. Table row", ui.row("Approve colour grade","Bloom Skincare · 22 Dec",ui.tag("Waiting on client","them")))}
+      ${ui.card("4. Status tag", `<div class="line">${ui.tag("Waiting on us","us")}${ui.tag("Waiting on client","them")}${ui.tag("Late","bad")}${ui.tag("Done","good")}${ui.tag("Finance")}</div>`)}
+      ${ui.card("5. Card", ui.card("Card inside", "<p>A titled box for one group of things.</p>"))}
+      ${ui.card("6. Tabs", ui.tabs([["all","All"],["us","On us"],["them","On client"]],"all"))}
+      ${ui.card("7. Empty state", ui.empty("No invoices for this client yet."))}
+      ${ui.card("8. Alert", ui.alert("Call with Bloom Skincare in 10 minutes.", ui.button("Prepare","primary")))}`;
+  </script>
+</body>
+</html>

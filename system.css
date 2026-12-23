@@ -1,0 +1,64 @@
+/* Design tokens. Screens use only these and the components below. */
+:root {
+  --bg: #f6f6f3; --surface: #ffffff; --line: #dcdcd5; --text: #1b1d22; --soft: #5b606b;
+  --accent: #2f55c4; --on-accent: #ffffff;
+  --us: #9a4d00; --us-bg: #fdecd8; --them: #5b3ea8; --them-bg: #ede7fb;
+  --bad: #b3261e; --bad-bg: #fbe3e1; --good: #2e6b3a; --good-bg: #e2f1e4;
+  --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px; --s5: 40px;
+  --t-title: 600 28px/1.2 system-ui, sans-serif;
+  --t-heading: 600 17px/1.3 system-ui, sans-serif;
+  --t-body: 400 15px/1.5 system-ui, sans-serif;
+  --t-small: 400 13px/1.4 system-ui, sans-serif;
+  --radius: 8px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0b1224; --surface: #121d38; --line: #273559; --text: #ffffff; --soft: #bac5df;
+  --accent: #8fabff; --on-accent: #0b1224;
+  --us: #ffc078; --us-bg: #3d2a14; --them: #cbb8ff; --them-bg: #2d2352;
+  --bad: #ff9a91; --bad-bg: #461d22; --good: #9bdba6; --good-bg: #17382a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: var(--t-body); }
+a { color: var(--accent); }
+h1 { font: var(--t-title); margin: 0; }
+h2 { font: var(--t-heading); margin: 0 0 var(--s2); }
+p { margin: 0; }
+.small { font: var(--t-small); color: var(--soft); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* 1 Button */
+.btn { display: inline-block; padding: var(--s2) var(--s3); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); color: var(--text); font: var(--t-small); text-decoration: none; cursor: pointer; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+/* 2 Input */
+.field { display: inline-flex; flex-direction: column; gap: var(--s1); font: var(--t-small); color: var(--soft); }
+.input { padding: var(--s2); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); font: var(--t-small); }
+/* 3 Table row */
+.row { display: grid; grid-template-columns: 1fr auto; gap: var(--s1) var(--s3); align-items: center; padding: var(--s2) 0; border-top: 1px solid var(--line); }
+.row .end { text-align: right; }
+/* 4 Status tag */
+.tag { display: inline-block; padding: 0 var(--s2); border-radius: 99px; border: 1px solid var(--line); font: var(--t-small); white-space: nowrap; }
+.tag.us { background: var(--us-bg); color: var(--us); border-color: var(--us); }
+.tag.them { background: var(--them-bg); color: var(--them); border: 1px dashed var(--them); }
+.tag.bad { background: var(--bad-bg); color: var(--bad); border-color: var(--bad); }
+.tag.good { background: var(--good-bg); color: var(--good); border-color: var(--good); }
+/* 5 Card */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); min-width: 0; }
+.card.quote { border-left: 4px solid var(--accent); }
+/* 6 Tabs */
+.tabs { display: flex; flex-wrap: wrap; gap: var(--s1); border-bottom: 1px solid var(--line); }
+.tab { padding: var(--s2) var(--s3); border: 0; border-bottom: 3px solid transparent; background: none; color: var(--soft); font: var(--t-small); cursor: pointer; }
+.tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+/* 7 Empty state */
+.empty { padding: var(--s4) var(--s3); border: 1px dashed var(--line); border-radius: var(--radius); text-align: center; color: var(--soft); }
+/* 8 Alert */
+.alert { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s2);
+  padding: var(--s2) var(--s3); border-radius: var(--radius); background: var(--us-bg); color: var(--us); border: 1px solid var(--us); }
+
+/* Layout helpers */
+.stack { display: flex; flex-direction: column; gap: var(--s3); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--s3); align-items: start; }
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.between { justify-content: space-between; }
