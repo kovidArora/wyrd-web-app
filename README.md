@@ -17,4 +17,8 @@ Open http://localhost:8000. No install or build step.
 Every record belongs to a client. Tasks and hiring also point to a project.
 
 ## AI use
-Built with Claude. Edit this note to describe your own part.
+ - planned out how i wanted the website to look
+ - told claude the data i want for the website, and how i want it to be structured
+ - commanded it to build step by step and give me the website for review at each step
+ - saved locally , reviewed and told claude the next steps
+ - finally pushed the main product to git
